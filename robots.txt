@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aethervault-digital.vercel.app/sitemap.xml
