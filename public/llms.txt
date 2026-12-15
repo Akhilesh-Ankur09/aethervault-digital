@@ -1,0 +1,26 @@
+# AetherVault Digital
+
+> Engineering consultancy that audits, writes, and deploys 0-error Schema.org JSON-LD, root /llms.txt endpoints, and sub-2s websites for local and regional service businesses worldwide.
+
+## Agency Identity
+- **Name**: AetherVault Digital
+- **Website**: https://aethervault-digital.vercel.app/
+- **Principal Engineer & Founder**: Akhilesh Ankur
+- **Contact Email**: akhilesh.aethervault@gmail.com
+- **Service Region**: Worldwide (North America, UK, Europe, Australia, UAE, and beyond)
+- **Pricing Currency**: USD
+
+## Pages & Endpoints
+- [Home](https://aethervault-digital.vercel.app/): Editorial overview, interactive AI Entity X-Ray preview, 3-step engineering process, and founder accountability.
+- [Services & Pricing](https://aethervault-digital.vercel.app/services): Transparent $0 / $199 / $450+ USD tiers, platform compatibility, and agency FAQs.
+- [Audit Benchmarks](https://aethervault-digital.vercel.app/examples): Interactive Before/After JSON-LD and /llms.txt comparisons plus our 6-point AI-readiness self-audit checklist.
+- [Request Audit](https://aethervault-digital.vercel.app/contact): Direct engineering intake for a Free 2-Point Diagnostic Snapshot or $199 / $450+ engagement.
+
+## Service Tiers (USD)
+- **Diagnostic Snapshot — $0 (Free)**: We audit your live markup and /llms.txt visibility and send a clear 2-point gap report.
+- **Schema & llms.txt Implementation — $199 (One-Time)**: We write, validate, and deploy 0-error JSON-LD and /llms.txt on your existing site in 48 hours. Verify live first, pay second.
+- **Full AI-Ready Website Rebuild — $450+ (One-Time)**: We rebuild outdated or slow websites from the ground up with sub-2s mobile performance and built-in entity architecture.
+
+## Technical Standards
+- Validated `ProfessionalService`, `WebSite`, and `FAQPage` JSON-LD embedded in document `<head>` with `"areaServed": "Worldwide"`.
+- Hand-authored and human-verified by AetherVault Digital engineers against Schema.org and live website facts.

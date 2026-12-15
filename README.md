@@ -1,33 +1,34 @@
-# AetherVault Digital — AI Search Visibility & Web Performance Engineering
+# AetherVault Digital — Bento AI-Search Engineering Studio
 
 **Live Site:** [https://aethervault-digital.vercel.app](https://aethervault-digital.vercel.app)
 
-AetherVault Digital helps local practices and high-trust service businesses become discoverable, verifiable, and recommended across **ChatGPT**, **Perplexity**, **Google AI Overviews**, and traditional search engines.
+AetherVault Digital audits, writes, and deploys 0-error Schema.org JSON-LD, root `/llms.txt` endpoints, and sub-2s websites for local and regional service businesses worldwide.
 
 ---
 
-## Core Architecture & Engineering Standards
+## Architecture & Routes (Next.js App Router)
 
-- **Structured Entity Graphs (`Schema.org` JSON-LD):** Hand-engineered `LocalBusiness`, `MedicalBusiness`, and `FAQPage` structured data validated against Google Rich Results Test so LLMs and search crawlers parse exact services, hours, locations, and credentials without hallucination.
-- **Core Web Vitals & Mobile Speed Sprints:** Sub-2.5s Largest Contentful Paint (LCP), zero layout shift, clean semantic HTML, and lightweight asset delivery engineered for high-intent mobile traffic.
-- **Crawler & Indexing Hygiene:** Standards-compliant `robots.txt`, XML sitemaps, canonical tags, and Google Search Console verification.
-
----
-
-## Repository Contents
-
-| File | Purpose |
+| Route | Purpose |
 | :--- | :--- |
-| `index.html` | Production agency site with embedded `LocalBusiness` & `FAQPage` JSON-LD schema |
-| `sitemap.xml` | XML sitemap indexed in Google Search Console |
-| `robots.txt` | Search engine & AI crawler directives |
+| `/` | Bento Product Showcase overview: AI Entity X-Ray widget, interactive SVG data-flow diagram, 3-tile sprint row, and compact previews |
+| `/services` | Full `$0` / `$199` / `$450+` USD Bento pricing cards, CMS compatibility, and straight-answer FAQs |
+| `/examples` | Interactive Before/After JSON-LD & `/llms.txt` benchmarks plus the 6-point AI-readiness self-audit checklist |
+| `/contact` | Bento audit intake form (`POST /api/audit-request`) and verify-first payment assurance |
+| `/llms.txt` | Root machine-readable agency brief served from `public/llms.txt` |
 
 ---
 
-## Founder & Engineering Lead
+## Local Development & Verification
 
-**Akhilesh Ankur** — AI Engineer & Founder  
-- **Portfolio:** [akhilesh-ankur09.github.io](https://akhilesh-ankur09.github.io)  
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+## Founder & Principal Engineer
+
+**Akhilesh Ankur** — Founder & Principal Engineer  
 - **GitHub:** [@Akhilesh-Ankur09](https://github.com/Akhilesh-Ankur09)  
 - **LinkedIn:** [linkedin.com/in/akhilesh-ankur-3354712aa](https://www.linkedin.com/in/akhilesh-ankur-3354712aa)  
-- **Agency Inquiries:** `akhilesh.aethervault@gmail.com`
+- **Email:** `akhilesh.aethervault@gmail.com`
